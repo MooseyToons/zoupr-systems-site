@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "paper_only": true,
-  "generated_epoch": 1795923581.1272492,
+  "generated_epoch": 1795923645.678318,
   "source": "Read-only paper ledger extraction from authorized laptop",
   "events": [
     {
@@ -104,17 +104,17 @@
   "research_health": {
     "spider": {
       "state": "researching",
-      "updated_epoch": 1795923580.3536673,
+      "updated_epoch": 1795923643.7020805,
       "last_observed_swap_epoch": 1794778922.9102976
     },
     "python": {
       "state": "running",
-      "updated_epoch": 1795923510.1082075,
+      "updated_epoch": 1795923600.0824006,
       "roles": 9
     },
     "qwen": {
       "state": "running",
-      "updated_epoch": 1795923573.1740398,
+      "updated_epoch": 1795923633.210377,
       "cycle_result": "no_new_batch"
     },
     "grok": {
