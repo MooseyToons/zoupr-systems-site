@@ -1,36 +1,23 @@
 {
   "schema": 1,
   "paper_only": true,
-  "generated_epoch": 1796073456.9564526,
+  "generated_epoch": 1796073521.6842911,
   "source": "Read-only paper ledger extraction from authorized laptop",
-  "events": [
-    {
-      "id": "b8d1ce771a38560844-SELL",
-      "epoch": 1795987057.6444988,
-      "action": "SELL",
-      "source": "COPY",
-      "symbol": "",
-      "mint": "BcyKDxvQigR4ZatHFjwqyKYS7svL2JjP672recqDpump",
-      "size": 2.0,
-      "currency": "USD",
-      "paper_only": true,
-      "modeled_not_verified_fill": true
-    }
-  ],
+  "events": [],
   "research_health": {
     "spider": {
       "state": "researching",
-      "updated_epoch": 1796073456.0127687,
+      "updated_epoch": 1796073519.811576,
       "last_observed_swap_epoch": 1794778922.9102976
     },
     "python": {
       "state": "running",
-      "updated_epoch": 1796073389.876968,
+      "updated_epoch": 1796073480.2437317,
       "roles": 9
     },
     "qwen": {
       "state": "running",
-      "updated_epoch": 1796073411.850734,
+      "updated_epoch": 1796073471.8894627,
       "cycle_result": "no_new_batch"
     },
     "grok": {
